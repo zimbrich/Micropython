@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "path": "esp32_test",
+      "name": "📁 esp32_test (MicroPython)"
+    }
+  ],
+  "settings": {
+    "micropythonStudio.project": true,
+    "micropythonStudio.targetMCU": "esp32",
+    "micropythonStudio.language": "Micropython",
+    "python.terminal.activateEnvironment": false
+  }
+}

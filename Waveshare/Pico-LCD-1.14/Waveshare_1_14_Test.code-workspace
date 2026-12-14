@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Raspberry Pi Pico/Test with VS Code/Waveshare_1_14_Test"
+		},
+		{
+			"path": "../../../../pyads"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.languageServer": "Pylance",
+		"circuitpythonsync.cpfullversion": "10.2.0",
+		"circuitpythonsync.cpboardname": "raspberry_pi_pico2_w",
+		"circuitpythonsync.drivepath": "E:",
+		"python.analysis.extraPaths": [
+			"c:\\Users\\david\\AppData\\Roaming\\Code\\User\\globalStorage\\padgettholdings.circuitpythonsync\\stubs\\circuitpython_stubs-10.2.0\\board_definitions\\raspberry_pi_pico2_w",
+			"c:\\Users\\david\\AppData\\Roaming\\Code\\User\\globalStorage\\padgettholdings.circuitpythonsync\\stubs\\circuitpython_stubs-10.2.0"
+		]
+	}
+}
